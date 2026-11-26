@@ -68,7 +68,7 @@ Images consultées sur Wikimedia Commons pour mesurer et comparer. **Elles ne so
 | Tours de culée | Murs percés d'arc, tourelles crénelées, toit en croupe | ~11 × 15 m |
 | Contexte | Tamise, quais, pelouses, arbres et immeubles génériques en `InstancedMesh`, deux bateaux, reflets de nuit | 268 m entre culées (880 ft) |
 
-Toutes les dimensions et leurs sources sont regroupées dans [`src/model/dimensions.js`](src/model/dimensions.js) (1 unité = 1 m). Les géométries sont fusionnées par matériau : la scène reste sous les 60 draw calls.
+Toutes les dimensions et leurs sources sont regroupées dans [`src/model/dimensions.js`](src/model/dimensions.js) (1 unité = 1 m). Les géométries sont fusionnées par matériau : une image complète demande moins de 60 draw calls, ombres comprises.
 
 ## Commandes
 
@@ -88,14 +88,14 @@ Les vues s'ouvrent aussi par l'adresse : `#facade`, `#troisquarts`, `#aerien`, `
 
 Téléchargez la dernière version sur la page [Releases](https://github.com/JulesROGUE/tower-bridge-3d/releases/latest).
 
-**Windows** : téléchargez l'exécutable portable `…-portable.exe` et lancez-le, sans installation.
+**Windows** : téléchargez l'exécutable portable `Tower.Bridge.3D-1.0.0-portable.exe` et lancez-le, sans installation.
 
 > L'exécutable n'est pas signé : Windows SmartScreen peut afficher « Windows a protégé votre ordinateur ». Cliquez sur **Informations complémentaires** puis **Exécuter quand même**.
 
 **Linux** :
 
-- AppImage : `chmod +x Tower*.AppImage` puis lancez le fichier ;
-- Debian / Ubuntu : `sudo apt install ./tower-bridge-3d_*.deb`.
+- AppImage : `chmod +x Tower.Bridge.3D-1.0.0-linux-x86_64.AppImage` puis lancez le fichier ;
+- Debian / Ubuntu : `sudo apt install ./Tower.Bridge.3D-1.0.0-linux-amd64.deb`.
 
 ## Développement
 
